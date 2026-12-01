@@ -5,10 +5,10 @@ Copyright 2004-2026, Lars Nerger, Alfred Wegener Institute, Helmholtz Center
 for Polar and Marine Research, Bremerhaven, Germany. 
 For license information, please see the file LICENSE.txt.
 
-Currently, the regular PDAF website (http://pdaf.awi.de) is not accessible
-for technical reasons. For basic documentation and tutorials see
-https://github.com/PDAF/PDAF_docu_tutorials
+For full documentation and tutorial, see: http://pdaf.awi.de 
 
+We recommend to subscribe to the PDAF mailing list via the
+online form at https://pdaf.awi.de/register
 
 ## Introduction
 
@@ -49,12 +49,12 @@ The PDAF release provides also
 ## First Steps with PDAF
 
 A good starting point for using PDAF is to run a tutorial example.
-The page  https://github.com/PDAF/PDAF_docu_tutorials/blob/main/First_steps.md
+The web site  http://pdaf.awi.de/trac/wiki/FirstSteps 
 provides hints on getting started with PDAF.
 
 ## PDAF tutorials
 The page
-https://github.com/PDAF/PDAF_docu_tutorials/blob/main/Tutorial.md
+https://pdaf.awi.de/trac/wiki/PdafTutorial
 provides tutorial slide sets that explain the implementation
 steps and how to compile and run the tutorial examples. 
 
@@ -209,14 +209,13 @@ notebook computers to supercomputers, e.g.:
 - MacOS
 - Cray CLE
 - NEC Aurora
-- ARM64
 - Microsoft Windows 10 with Cygwin
 
 ## Citing PDAF
 
 PDAF is developed by researchers. Thus, with respect to science, please cite PDAF,
 when you publish work obtained using the software. For more information on how to
-cite PDAF, see https://github.com/PDAF/PDAF_docu_tutorials/blob/main/Citing_PDAF.md
+cite PDAF, see https://pdaf.awi.de/trac/wiki/CitingPDAF
 
 ## Contact Information
 
