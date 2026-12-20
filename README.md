@@ -8,7 +8,7 @@ For license information, please see the file LICENSE.txt.
 Currently, the regular PDAF website (http://pdaf.awi.de) is not accessible
 for technical reasons. For basic documentation and tutorials see
 https://github.com/PDAF/PDAF_docu_tutorial
-(We expect that the regular PDAF website wit the full documentation will be back online on January 4, 2027.
+(We expect that the regular PDAF website wit the full documentation will be back online on January 4, 2027)
 
 We recommend to subscribe to the PDAF mailing list via the
 online form at https://pdaf.awi.de/register
